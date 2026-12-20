@@ -1,0 +1,105 @@
+#container{
+    border: 2px solid #121010;
+  width: 80%;
+  margin: 0 auto;
+  background-color: #fff;
+  padding-top: 0;
+  height: 90%;
+}
+#h1{
+  color: #333;
+  font-size: 24px;
+  text-align: center;
+  /* margin-bottom: auto; */
+  background-color: #aaa4a4;
+  height: 50px;
+  line-height: 50px;
+  margin-top: 0;
+}
+.elements a, .elements2 a {
+    text-decoration: none;
+}
+.elements{
+  align-items: left;
+  padding: 10px;
+  margin: 5px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+  .elements2{
+    align-items: left;
+    padding: 10px;
+  text-decoration: none;
+  margin: 5px;
+
+  }
+  #span1{
+    color: #cf0b0b;
+    font-size: 24px;
+    
+  }
+  #btn1{
+    background-color: #1895de;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn2{
+    background-color: #1895de;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn3{
+    background-color:  #1895de;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn4{
+    background-color:  #1895de;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn5{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn6{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn7{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #btn8{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
