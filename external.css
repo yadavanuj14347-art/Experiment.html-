@@ -1,0 +1,50 @@
+.outer{
+    border: 2px solid black;
+    /* width: 850px; */
+    margin:  auto;
+    padding: 15px;
+    height: 630px;
+}
+#shop-name{
+text-align: center;
+background-color: #080908;
+font-size: 50px;
+color: white;
+height: 70px;
+}
+ #cut { 
+   
+font-size: 20px;
+text-decoration: line-through;
+}
+#final-price{
+font-size: 30px;
+text-align: center; 
+color: rgb(12, 229, 12);
+border-radius: 2px;
+}
+#add-to-cart{
+background-color: rgb(9, 77, 215);
+color: white;
+text-align: center;
+width: 600px;
+height: 50px;
+display: block;
+
+}
+#product-container{
+    border: 2px solid rgb(234, 231, 231);
+    height: 450px;
+    width: 600px;
+    align-items: center;
+    margin: 50px auto;
+}
+#product-image{
+    align-items: center;
+    border: 4px solid rgb(237, 219, 219);
+    /* border: 2px solid rgb(234, 231, 231); */
+    height: 270px;
+    width: 270px;
+    margin: auto;
+    background-color: rgb(245, 233, 233);
+}
